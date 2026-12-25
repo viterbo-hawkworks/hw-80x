@@ -4,9 +4,7 @@
 
 # HW-80X - 8-prop class 0 airframes
 
-**Class repo.** One repository per HAWK WORKS airframe class. Each aircraft in the class has its own folder, so another unit can be added here without creating another repository.
-
-**Record status:** stub — started 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been added yet.
+**Status:** stub, from alumni recollection (2026-12-25). No files or records yet.
 
 | Quick facts | |
 |---|---|
@@ -42,10 +40,7 @@ The 8-prop, class-0 aircraft is **HW-800** (unit 0), the early HAWK WORKS octoco
 
 ## What goes here
 
-- One folder per aircraft (`hw-800/`, ...), each with its own README and `assets/brand/`.
-- Class-wide notes and comparisons in this root README.
-- Files for one aircraft inside that aircraft's folder — `docs/`, `hardware/`, `firmware/`, `photos/` as material arrives; see [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md).
-- Rules and interfaces shared across aircraft (payload mounting, Avionics Plate, Pixhawk carrier) belong in the shared repositories linked above, not here.
+Aircraft files go in that aircraft's folder. Shared rules and interfaces belong in the linked repos.
 
 ---
 

@@ -4,7 +4,7 @@
 
 # HW-800 — Early 8-prop HAWK WORKS aircraft
 
-**Record status:** stub — created 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been added yet.
+**Status:** stub, from alumni recollection (2026-12-25). No files or records yet.
 
 | Quick facts | |
 |---|---|
@@ -34,7 +34,7 @@ Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/
 - Is there an 8-prop class beyond unit 0, or anything after it?
 - Where is it now and in what condition?
 
-## What should live in this folder once found
+## What to add here
 
 - Photos, design files/drawings, BOM, reports/slides
 - Firmware/parameters and flight logs
@@ -42,7 +42,7 @@ Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/
 
 ## Sources
 
-- 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
+- Jon Fortney (alumnus), 2026-12-25. Initial recollection, unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
 
 [Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
 
